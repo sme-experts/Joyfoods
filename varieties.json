@@ -1,0 +1,268 @@
+{
+  "chocolates": [
+    {
+      "name": "Plain Chocolates",
+      "description": "A classic chocolate option for a simple cocoa treat."
+    },
+    {
+      "name": "Dry Fruit Chocolate",
+      "description": "Chocolate paired with pieces of dry fruit."
+    },
+    {
+      "name": "Flavoured Chocolates",
+      "description": "Chocolate with added flavour. Ask which flavours are available."
+    },
+    {
+      "name": "Chocolate Fudge",
+      "description": "A rich, chocolatey confection for an after-meal treat."
+    },
+    {
+      "name": "Chocolate Truffle",
+      "description": "A small chocolate confection with a rich cocoa taste."
+    },
+    {
+      "name": "Chocolate Lollipop",
+      "description": "Chocolate served on a stick for easy snacking."
+    }
+  ],
+  "cookies": [
+    {
+      "name": "Butter Cookies",
+      "description": "A buttery cookie to pair with tea or coffee."
+    },
+    {
+      "name": "Wheat Cookies",
+      "description": "A wheat-based cookie with a mild, grain-forward taste."
+    },
+    {
+      "name": "Millet Cookies",
+      "description": "A millet-based cookie with an earthy grain flavour."
+    },
+    {
+      "name": "Mushroom Cookies",
+      "description": "A cookie variety featuring mushroom."
+    },
+    {
+      "name": "Moringa Cookies",
+      "description": "A cookie variety featuring moringa."
+    },
+    {
+      "name": "New York Bounty Cookies",
+      "description": "A cookie inspired by the chocolate-and-coconut combination."
+    },
+    {
+      "name": "Nankhatai Cookies",
+      "description": "A traditional Indian shortbread-style biscuit."
+    },
+    {
+      "name": "Triple Chocolate Blueberry Cookies",
+      "description": "A triple-chocolate cookie with a fruity blueberry note."
+    }
+  ],
+  "pickles": [
+    {
+      "name": "Pavakkai Pickle",
+      "description": "Bitter gourd pickle with a distinctive bitter note."
+    },
+    {
+      "name": "Mushroom Pickle",
+      "description": "Mushroom pickle with an earthy flavour."
+    },
+    {
+      "name": "Tomato Pickle",
+      "description": "Tomato pickle with a bright, tangy taste."
+    },
+    {
+      "name": "Brinjal Pickle",
+      "description": "A pickle made with brinjal, also called eggplant."
+    },
+    {
+      "name": "Mixed Fruit Pickle",
+      "description": "A fruit-based pickle with a mix of sweet and tangy notes."
+    },
+    {
+      "name": "Vazhai Poo Pickle",
+      "description": "A pickle featuring banana blossom."
+    },
+    {
+      "name": "Vazhai Thandu Pickle",
+      "description": "A pickle featuring banana stem."
+    },
+    {
+      "name": "Murungai Kaai Pickle",
+      "description": "A pickle featuring drumstick pods."
+    }
+  ],
+  "premixes": [
+    {
+      "name": "Rava Dhosa Mix",
+      "description": "A semolina mix for making dosai."
+    },
+    {
+      "name": "Ragi Dhosa Mix",
+      "description": "A finger millet mix for making dosai."
+    },
+    {
+      "name": "Adai Dhosai Mix",
+      "description": "A lentils mix for making adai dosai."
+    },
+    {
+      "name": "Millet Adai Dhosa Mix",
+      "description": "A millet mix for making dosai."
+    },
+    {
+      "name": "Kuthiravali Paruppu Vadai Mix",
+      "description": "A barnyard millet mix for making paruppu vadai, a savoury lentil fritter."
+    },
+    {
+      "name": "Varagu Paruppu Vadai Mix",
+      "description": "A kodo millet mix for making paruppu vadai, a savoury lentil fritter."
+    },
+    {
+      "name": "Thinai Paruppu Vadai Mix",
+      "description": "A foxtail millet mix for making paruppu vadai, a savoury lentil fritter."
+    },
+    {
+      "name": "Samai Paruppu Vadai Mix",
+      "description": "A little millet mix for making paruppu vadai, a savoury lentil fritter."
+    },
+    {
+      "name": "Thinai Kollukattai Mix",
+      "description": "A foxtail millet mix for making steamed kollukattai dumplings."
+    },
+    {
+      "name": "Thooya Malli Kollukattai Mix",
+      "description": "A Thooya Malli rice mix for making steamed kollukattai dumplings."
+    },
+    {
+      "name": "Sivapu Arisi Kollukattai Mix",
+      "description": "A red rice mix for making steamed kollukattai dumplings."
+    },
+    {
+      "name": "Pacharisi Kollukattai Mix",
+      "description": "A raw rice mix for making steamed kollukattai dumplings."
+    },
+    {
+      "name": "Poongar Arisi Kollukattai Mix",
+      "description": "A Poongar rice mix for making steamed kollukattai dumplings."
+    },
+    {
+      "name": "Mapillai Samba Puttu Mix",
+      "description": "A Mapillai Samba rice mix for making steamed puttu."
+    },
+    {
+      "name": "Sivapu Arisi Puttu Mix",
+      "description": "A red rice mix for making steamed puttu."
+    },
+    {
+      "name": "Karuppu Kavuni Puttu Mix",
+      "description": "A Karuppu Kavuni black rice mix for making steamed puttu."
+    },
+    {
+      "name": "Kattu Yanam Rice Murukku Mix",
+      "description": "A Kattu Yanam rice mix for making crunchy murukku."
+    },
+    {
+      "name": "Mapillai Samba Murukku Mix",
+      "description": "A Mapillai Samba rice mix for making crunchy murukku."
+    },
+    {
+      "name": "Poongar Arisi Murukku Mix",
+      "description": "A Poongar rice mix for making crunchy murukku."
+    },
+    {
+      "name": "Ragi Murukku Mix",
+      "description": "A finger millet mix for making crunchy murukku."
+    },
+    {
+      "name": "Kambu Murukku Mix",
+      "description": "A pearl millet mix for making crunchy murukku."
+    },
+    {
+      "name": "Varagu Pongal Mix",
+      "description": "A kodo millet mix for making pongal."
+    },
+    {
+      "name": "Kuthiravali Pongal Mix",
+      "description": "A barnyard millet mix for making pongal."
+    },
+    {
+      "name": "Thinai Pongal Mix",
+      "description": "A foxtail millet mix for making pongal."
+    },
+    {
+      "name": "Karuppu Kavuni Kanji Mix",
+      "description": "A Karuppu Kavuni black rice mix for making kanji porridge."
+    },
+    {
+      "name": "Karuppu Ulundhu Kanji Mix",
+      "description": "A black gram mix for making kanji porridge."
+    },
+    {
+      "name": "Solam Paniyaram Mix",
+      "description": "A sorghum mix for making paniyaram."
+    },
+    {
+      "name": "Kambu Ladoo Premix",
+      "description": "A pearl millet mix for making ladoo sweets."
+    },
+    {
+      "name": "Kambu Poori Mix",
+      "description": "A pearl millet mix for making poori."
+    },
+    {
+      "name": "Jowhar Poori Mix",
+      "description": "A sorghum mix for making poori."
+    },
+    {
+      "name": "Karuppu Kavuni Chapathi Mix",
+      "description": "A Karuppu Kavuni black rice mix for making chapathi."
+    },
+    {
+      "name": "Mapillai Samba Chapathi Mix",
+      "description": "A Mapillai Samba rice mix for making chapathi."
+    },
+    {
+      "name": "Poongar Chapathi Mix",
+      "description": "A Poongar rice mix for making chapathi."
+    }
+  ],
+  "squashes-and-syrups": [
+    {
+      "name": "Nannari Syrup",
+      "description": "A traditional syrup with the earthy aroma of Nannari root."
+    },
+    {
+      "name": "Communion Nectar",
+      "description": "Ask Joy Foods about the nectar’s flavour and available pack sizes."
+    },
+    {
+      "name": "Mango Squash",
+      "description": "A fruity squash with the sweet taste of mango."
+    },
+    {
+      "name": "Orange Squash",
+      "description": "A citrus squash with a bright orange flavour."
+    },
+    {
+      "name": "Pineapple Squash",
+      "description": "A tropical squash with a sweet-tart pineapple taste."
+    },
+    {
+      "name": "Grape Squash",
+      "description": "A fruit squash with the sweet taste of grapes."
+    }
+  ],
+  "millet-powder": [
+    {
+      "name": "Millet Powder",
+      "description": "A millet-based powder for pantry use. Ask which millet varieties and pack sizes are available."
+    }
+  ],
+  "jam": [
+    {
+      "name": "Jam",
+      "description": "A fruit preserve to spread on toast or pair with baked treats. Ask which fruit flavours are currently available."
+    }
+  ]
+}
